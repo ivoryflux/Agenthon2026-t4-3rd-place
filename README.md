@@ -1,8 +1,23 @@
 # Pluto: Agenthon 2026 Track 4 (Explainability), 3rd place
 
-**S. M. Solaiman Kalam**, Team Pluto (solo entry)
-Islamic University of Technology (IUT), Bangladesh
-solaimankalam05@gmail.com · [github.com/SolaimanK05](https://github.com/SolaimanK05)
+[![Agenthon 2026 Track 4: 3rd of 63](https://img.shields.io/badge/Agenthon_2026_Track_4-3rd_of_63-E5A50A)](https://www.agenthon.net/#leaderboard)
+[![Final score 0.4768](https://img.shields.io/badge/final_score-0.4768-0366D6)](https://www.agenthon.net/#leaderboard)
+[![NeurIPS 2026 competition](https://img.shields.io/badge/NeurIPS-2026_competition-6F42C1)](https://www.agenthon.net/)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-yellow)](LICENSE)
+
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Standard library only](https://img.shields.io/badge/dependencies-standard_library_only-2EA44F)
+![Docker linux/amd64](https://img.shields.io/badge/Docker-linux%2Famd64-2496ED?logo=docker&logoColor=white)
+![NVIDIA Nemotron 3 Super](https://img.shields.io/badge/NVIDIA-Nemotron_3_Super-76B900?logo=nvidia&logoColor=white)
+![OpenAI-compatible API](https://img.shields.io/badge/API-OpenAI--compatible-412991)
+![BM25 retrieval](https://img.shields.io/badge/retrieval-BM25-F37626)
+![pytest: 76 passed](https://img.shields.io/badge/pytest-76_passed-0A9EDC?logo=pytest&logoColor=white)
+![GitHub Container Registry](https://img.shields.io/badge/image-GHCR-181717?logo=github&logoColor=white)
+
+**S. M. Solaiman Kalam**, Team Pluto (solo entry)<br>
+Islamic University of Technology (IUT), Bangladesh<br>
+Email: solaimankalam05@gmail.com<br>
+GitHub: [SolaimanK05](https://github.com/SolaimanK05)
 
 **Result:** 3rd of 63 teams in Track 4 (Explainability) of Agenthon 2026, a NeurIPS 2026
 competition, with a final score of **0.4768** on the [official leaderboard](https://www.agenthon.net/#leaderboard).
