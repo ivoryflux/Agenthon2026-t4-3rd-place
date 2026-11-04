@@ -1,18 +1,22 @@
 # Pluto: Agenthon 2026 Track 4 (Explainability), 3rd place
 
-[![Agenthon 2026 Track 4: 3rd of 63](https://img.shields.io/badge/Agenthon_2026_Track_4-3rd_of_63-E5A50A)](https://www.agenthon.net/#leaderboard)
-[![Final score 0.4768](https://img.shields.io/badge/final_score-0.4768-0366D6)](https://www.agenthon.net/#leaderboard)
-[![NeurIPS 2026 competition](https://img.shields.io/badge/NeurIPS-2026_competition-6F42C1)](https://www.agenthon.net/)
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-yellow)](LICENSE)
+<p align="center">
+  <a href="https://www.agenthon.net/#leaderboard"><img src="https://img.shields.io/badge/Agenthon_2026_Track_4-3rd_of_63-E5A50A" alt="Agenthon 2026 Track 4: 3rd of 63"></a>
+  <a href="https://www.agenthon.net/#leaderboard"><img src="https://img.shields.io/badge/final_score-0.4768-0366D6" alt="Final score 0.4768"></a>
+  <a href="https://www.agenthon.net/"><img src="https://img.shields.io/badge/NeurIPS-2026_competition-6F42C1" alt="NeurIPS 2026 competition"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-yellow" alt="Licence: MIT"></a>
+</p>
 
-![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
-![Standard library only](https://img.shields.io/badge/dependencies-standard_library_only-2EA44F)
-![Docker linux/amd64](https://img.shields.io/badge/Docker-linux%2Famd64-2496ED?logo=docker&logoColor=white)
-![NVIDIA Nemotron 3 Super](https://img.shields.io/badge/NVIDIA-Nemotron_3_Super-76B900?logo=nvidia&logoColor=white)
-![OpenAI-compatible API](https://img.shields.io/badge/API-OpenAI--compatible-412991)
-![BM25 retrieval](https://img.shields.io/badge/retrieval-BM25-F37626)
-![pytest: 76 passed](https://img.shields.io/badge/pytest-76_passed-0A9EDC?logo=pytest&logoColor=white)
-![GitHub Container Registry](https://img.shields.io/badge/image-GHCR-181717?logo=github&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&amp;logoColor=white" alt="Python 3.13">
+  <img src="https://img.shields.io/badge/dependencies-standard_library_only-2EA44F" alt="Standard library only">
+  <img src="https://img.shields.io/badge/Docker-linux%2Famd64-2496ED?logo=docker&amp;logoColor=white" alt="Docker linux/amd64">
+  <img src="https://img.shields.io/badge/NVIDIA-Nemotron_3_Super-76B900?logo=nvidia&amp;logoColor=white" alt="NVIDIA Nemotron 3 Super">
+  <img src="https://img.shields.io/badge/API-OpenAI--compatible-412991" alt="OpenAI-compatible API">
+  <img src="https://img.shields.io/badge/retrieval-BM25-F37626" alt="BM25 retrieval">
+  <img src="https://img.shields.io/badge/pytest-76_passed-0A9EDC?logo=pytest&amp;logoColor=white" alt="pytest: 76 passed">
+  <img src="https://img.shields.io/badge/image-GHCR-181717?logo=github&amp;logoColor=white" alt="GitHub Container Registry">
+</p>
 
 **S. M. Solaiman Kalam**, Team Pluto (solo entry)<br>
 Islamic University of Technology (IUT), Bangladesh<br>
