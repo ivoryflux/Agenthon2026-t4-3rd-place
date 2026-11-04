@@ -1,0 +1,4 @@
+# Only agent/ goes into the image; keep the build context small and secret-free.
+*
+!agent/
+agent/**/__pycache__

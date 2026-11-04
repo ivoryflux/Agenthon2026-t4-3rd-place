@@ -1,0 +1,18 @@
+# secrets - never commit
+.env
+*.key
+team_key*
+submission.zip
+*.zip
+
+# local artefacts
+kit/
+results/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated submission files (pack adds the team_id)
+submission/
+.pytest_cache/
