@@ -40,6 +40,9 @@ IMAGE=ghcr.io/solaimank05/agenthon-pluto-t4@sha256:fc91e4bf987636bcc67c885724e73
 docker pull "$IMAGE"
 ```
 
+The image is public and needs no login. If `docker pull` says `denied`, Docker is sending an old
+or expired saved login for `ghcr.io`: run `docker logout ghcr.io` and pull again.
+
 **Or rebuild it from this repository.** The Final image was built from these files with one build
 argument. To also use the same base image, pin it first:
 
@@ -55,6 +58,12 @@ the Final was built on, instead of whatever that tag points to today. A rebuilt 
 Final's digest, because build metadata differs, but its agent files are the same. Check that with
 the comparison in [METHOD.md](../METHOD.md#verifying-the-code). **Do not leave out
 `--build-arg PLUTO_BASERATE=on`**: the `Dockerfile` default is `off`, and the Final ran with `on`.
+
+I tested this rebuild on 4 November 2026 with Docker Desktop on Windows. The build used the pinned
+base image, and the rebuilt image's four base layers were identical to the Final image's. Its 13
+agent files were byte-identical, and its settings were the same. Only the two layers holding the
+copied and compiled agent files differed, because they record the files' timestamps.
+Afterwards, `docker pull python:3.13-slim` points that tag back at the current base image.
 
 ## 3. Run one unit without a model
 
@@ -145,6 +154,15 @@ the agent on small synthetic units built around the scorer's traps (a missing en
 document, a wrong label and so on) and on every public unit. A fake model server (`scripts/fake_house.py`) stands in for the real one and produces good,
 garbled, cut-off, slow and failing replies. No network or model is needed. Without `./kit`, the
 tests that need the public units are skipped.
+
+On Windows, run the tests inside the checking image from step 4 instead, because the kit's scorer
+uses Linux-only file calls. In PowerShell:
+
+```powershell
+docker run --rm -v "${PWD}:/repo" -w /repo -e PYTHONPATH=/repo pluto-t4-check python -m pytest -q -p no:cacheprovider tests
+```
+
+This also gives 76 passed, in about two and a half minutes.
 
 ## 7. What to expect, and what not to
 

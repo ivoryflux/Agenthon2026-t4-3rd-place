@@ -172,8 +172,16 @@ docker rm pluto-final
 diff -r --exclude=__pycache__ agent agent-from-image && echo "identical"
 ```
 
-I ran this comparison (reading the image's layers directly) before publishing: all 13 files in
-`agent/` are byte-identical to the image. The image's settings, read from its configuration, are
+On Windows, after the same `docker create`, `docker cp` and `docker rm` lines, compare in PowerShell.
+Every one of the 13 lines should end in `True`:
+
+```powershell
+Get-ChildItem agent-from-image -Filter *.py | ForEach-Object { "$($_.Name) $((Get-FileHash $_.FullName).Hash -eq (Get-FileHash "agent/$($_.Name)").Hash)" }
+```
+
+I ran this comparison before publishing, reading the image's layers directly, and again on
+4 November 2026 with Docker Desktop on Windows, pulling the image anonymously. Both times all 13
+files in `agent/` were byte-identical to the image. The image's settings, read from its configuration, are
 `PLUTO_BLEND=0.5`, `PLUTO_WIDEN=2.0`, `PLUTO_SAMPLES=5`, `PLUTO_THINKING=off` and
 `PLUTO_BASERATE=on`. The last one comes from the build argument `--build-arg PLUTO_BASERATE=on`;
 the other four are the `Dockerfile` defaults.
